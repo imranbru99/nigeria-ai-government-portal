@@ -1,0 +1,518 @@
+{
+  "name": "Nigeria",
+  "slug": "nigeria",
+  "iso2": "NG",
+  "accent": "#008751",
+  "capital": "Abuja",
+  "officialName": "Federal Republic of Nigeria",
+  "tagline": "Abuja desks for the Tinubu federal executive and the states",
+  "population": "About 230 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Hausa",
+    "Yoruba",
+    "Igbo"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Uses the Tinubu-era names, including Marine and Blue Economy and Health and Social Welfare",
+    "Separates FIRS tax files from the National Identity Number",
+    "Routes by state and local government area, from Lagos and Kano to Rivers and the FCT"
+  ],
+  "priorityServices": [
+    "health-social-welfare",
+    "education",
+    "finance",
+    "interior",
+    "agriculture-food",
+    "marine-blue"
+  ],
+  "nationalFocus": "Federal ministries in Abuja, then the state and local government area that actually keeps the household record.",
+  "geo": {
+    "levels": [
+      "State",
+      "Local government area",
+      "Ward"
+    ],
+    "regions": [
+      {
+        "name": "Lagos",
+        "districts": [
+          {
+            "name": "Ikeja",
+            "areas": [
+              "Alausa",
+              "Opebi"
+            ]
+          },
+          {
+            "name": "Alimosho",
+            "areas": [
+              "Ikotun",
+              "Egbeda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kano",
+        "districts": [
+          {
+            "name": "Nassarawa",
+            "areas": [
+              "Hotoro",
+              "Giginyu"
+            ]
+          },
+          {
+            "name": "Fagge",
+            "areas": [
+              "Fagge",
+              "Sabon Gari"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rivers",
+        "districts": [
+          {
+            "name": "Port Harcourt",
+            "areas": [
+              "Diobu",
+              "Old GRA"
+            ]
+          },
+          {
+            "name": "Obio-Akpor",
+            "areas": [
+              "Rumuokoro",
+              "Rumuola"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Federal Capital Territory",
+        "districts": [
+          {
+            "name": "Abuja Municipal",
+            "areas": [
+              "Garki",
+              "Wuse"
+            ]
+          },
+          {
+            "name": "Bwari",
+            "areas": [
+              "Bwari",
+              "Kubwa"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal presidential republic. The President is head of state and head of government and appoints the Federal Executive Council, subject to Senate confirmation.",
+  "executive": "President Bola Ahmed Tinubu leads the Federal Executive Council, with Vice President Kashim Shettima. The federal ministries below are the portfolios residents meet alongside their state governments. Checked 2 December 2026.",
+  "repoDescription": "Nigeria citizen desk for President Tinubu's Federal Executive Council, including the Federal Ministry of Health and Social Welfare, the Federal Inland Revenue Service, and the Nigeria Immigration Service.",
+  "sources": [
+    "https://www.nigeria.gov.ng/",
+    "https://en.wikipedia.org/wiki/Federal_Executive_Council_(Nigeria)"
+  ],
+  "ministries": [
+    {
+      "slug": "health-social-welfare",
+      "name": "Federal Ministry of Health and Social Welfare",
+      "icon": "HeartPulse",
+      "description": "Federal ministry for public hospitals, primary-health policy and the National Health Insurance Authority arrangements residents use.",
+      "services": [
+        {
+          "name": "NHIA enrolment check",
+          "description": "Check whether a person is enrolled with the National Health Insurance Authority."
+        },
+        {
+          "name": "Federal teaching-hospital referral",
+          "description": "Ask a state facility for a referral into a federal teaching hospital."
+        },
+        {
+          "name": "Primary-health card",
+          "description": "Open a card at the primary health centre for your ward."
+        }
+      ],
+      "commonIssues": [
+        "Enrolment not found because the NIN was mistyped",
+        "Referral has no originating hospital number",
+        "Card still held in another local government"
+      ],
+      "documentTips": [
+        "The NIN and a government photo identity are required.",
+        "The receiving hospital looks for that number and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check an NHIA enrolment",
+          "steps": [
+            {
+              "title": "Quote the NIN",
+              "body": "The authority will not search on a first name alone."
+            },
+            {
+              "title": "Keep the referral slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Name the ward",
+              "body": "Ikeja and Alimosho do not share one card."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Federal Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "Federal ministry for national education policy, federal colleges and the examination bodies that sit under the education sector.",
+      "services": [
+        {
+          "name": "Federal-college admission query",
+          "description": "Ask how a federal college admission is confirmed for a candidate."
+        },
+        {
+          "name": "Basic-education certificate verification",
+          "description": "Ask for verification of a basic-education certificate."
+        },
+        {
+          "name": "Teacher-registration status",
+          "description": "Check a teacher's registration with the federal education authorities."
+        }
+      ],
+      "commonIssues": [
+        "Admission letter name differs from the NIN",
+        "Certificate number not on the register",
+        "Registration still shows a previous state of posting"
+      ],
+      "documentTips": [
+        "The NIN slip and the birth certificate must agree.",
+        "Quote the candidate number, the year and the state."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Confirm a federal-college admission",
+          "steps": [
+            {
+              "title": "Match the NIN",
+              "body": "A college will not rewrite a name from a social-media profile."
+            },
+            {
+              "title": "Quote the candidate number",
+              "body": "A surname search in a large state is not reliable."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new letter is not issued from a nickname."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Federal Ministry of Finance",
+      "icon": "Receipt",
+      "description": "Federal ministry that directs fiscal policy and the Federal Inland Revenue Service for tax identification and filings.",
+      "services": [
+        {
+          "name": "Tax-identification request",
+          "description": "Request a tax identification number from the Federal Inland Revenue Service."
+        },
+        {
+          "name": "Tax-clearance certificate",
+          "description": "Request a tax-clearance certificate for a contract or a visa pack."
+        },
+        {
+          "name": "Payment-receipt reprint",
+          "description": "Ask for a copy of a tax receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the NIN does not match the name",
+        "Clearance older than the body that asked for it allows",
+        "Reprint requested without the payment reference"
+      ],
+      "documentTips": [
+        "The NIN and the company or personal name must agree.",
+        "Quote the tax identification number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a tax identification number",
+          "steps": [
+            {
+              "title": "Match the NIN",
+              "body": "FIRS will not open a number on an unmatched name."
+            },
+            {
+              "title": "Quote the TIN",
+              "body": "A company name alone can match more than one file."
+            },
+            {
+              "title": "Give the reference",
+              "body": "The service will not search a year of payments on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Federal Ministry of Interior",
+      "icon": "Shield",
+      "description": "Federal ministry for internal security and the Nigeria Immigration Service, working with the National Identity Management Commission on identity.",
+      "services": [
+        {
+          "name": "NIN enrolment support",
+          "description": "See where a National Identification Number enrolment or correction is handled for your local government."
+        },
+        {
+          "name": "Passport-booklet application",
+          "description": "Apply for a Nigerian passport booklet through the Immigration Service."
+        },
+        {
+          "name": "Expatriate-quota enquiry",
+          "description": "Ask the Interior ministry about an expatriate quota already filed by an employer."
+        }
+      ],
+      "commonIssues": [
+        "Correction stalled because the date of birth differs",
+        "Application missing the NIN",
+        "File number not recognised"
+      ],
+      "documentTips": [
+        "Bring the birth certificate or the age declaration the centre asks for.",
+        "The NIN is required before a booklet is captured."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol or correct a NIN",
+          "steps": [
+            {
+              "title": "Use the centre for your area",
+              "body": "A Lagos centre does not correct a Kano record by phone."
+            },
+            {
+              "title": "Capture the NIN first",
+              "body": "The immigration desk will turn the file back without it."
+            },
+            {
+              "title": "Quote both numbers",
+              "body": "A company name is not unique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-food",
+      "name": "Federal Ministry of Agriculture and Food Security",
+      "icon": "Wheat",
+      "description": "Federal ministry for food security, farmer support and agricultural services that sit above the state agriculture ministries.",
+      "services": [
+        {
+          "name": "Farmer register listing",
+          "description": "Ask to be listed on the federal farmer register for your local government."
+        },
+        {
+          "name": "Input-support status",
+          "description": "Check whether a listed farmer is on the current input-support round."
+        },
+        {
+          "name": "Produce-export question",
+          "description": "Ask which federal agriculture paper a produce export needs before customs."
+        }
+      ],
+      "commonIssues": [
+        "Listing rejected because the ward was missing",
+        "Name missing after a local-government move",
+        "Question sent without the crop and the state"
+      ],
+      "documentTips": [
+        "Name the ward, the crop and the state.",
+        "Quote the farmer number from the listing."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm on the federal register",
+          "steps": [
+            {
+              "title": "Name the ward",
+              "body": "A state name alone does not place the farm."
+            },
+            {
+              "title": "Quote the farmer number",
+              "body": "A new round is not opened under a different spelling."
+            },
+            {
+              "title": "Name the crop",
+              "body": "A general email is not an export permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "marine-blue",
+      "name": "Federal Ministry of Marine and Blue Economy",
+      "icon": "Anchor",
+      "description": "Federal ministry created in the Tinubu structure for ports, shipping and the blue-economy side of maritime work.",
+      "services": [
+        {
+          "name": "Port-pass enquiry",
+          "description": "Ask how a port pass is requested for a named Nigerian port."
+        },
+        {
+          "name": "Cabotage question",
+          "description": "Ask whether a coastal shipping movement needs a cabotage paper."
+        },
+        {
+          "name": "Seafarer-document status",
+          "description": "Check the status of a seafarer document already lodged."
+        }
+      ],
+      "commonIssues": [
+        "Request missing the company tax number",
+        "Question sent without the vessel name",
+        "Status request missing the application number"
+      ],
+      "documentTips": [
+        "The employer and the tax number must match.",
+        "Give the vessel and the two ports."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a port pass",
+          "steps": [
+            {
+              "title": "Name the port",
+              "body": "Apapa and Onne are not the same pass."
+            },
+            {
+              "title": "Name the vessel",
+              "body": "A route nickname is not the vessel."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search a queue on a first name alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Federal Ministry of Works",
+      "icon": "Bus",
+      "description": "Federal ministry for federal highways and the public works that are not state roads.",
+      "services": [
+        {
+          "name": "Federal-highway project status",
+          "description": "Ask which federal project covers a highway between two towns."
+        },
+        {
+          "name": "Right-of-way question",
+          "description": "Ask whether a building sits in a federal highway right of way."
+        },
+        {
+          "name": "Weighbridge query",
+          "description": "Ask which weighbridge applies to a freight movement on a federal road."
+        }
+      ],
+      "commonIssues": [
+        "Local name of the road does not match the contract",
+        "Answer quotes the wrong kilometre",
+        "Query sent without the vehicle and the road"
+      ],
+      "documentTips": [
+        "Give the two towns and the state.",
+        "Describe the plot with the survey number if you have it."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a federal highway project",
+          "steps": [
+            {
+              "title": "Give both towns",
+              "body": "A ward nickname is not the contract name."
+            },
+            {
+              "title": "Use the survey number",
+              "body": "A photo without a location is not enough."
+            },
+            {
+              "title": "Name the road",
+              "body": "A state road and a federal highway are different desks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "communications",
+      "name": "Federal Ministry of Communications, Innovation and Digital Economy",
+      "icon": "Radio",
+      "description": "Federal ministry for communications policy, the digital economy and the identity systems that sit with NIMC alongside this portfolio.",
+      "services": [
+        {
+          "name": "SIM-NIN linkage complaint",
+          "description": "Ask where a SIM-to-NIN linkage failure is corrected."
+        },
+        {
+          "name": "Digital-service outage report",
+          "description": "Report a federal digital service that will not accept a NIN."
+        },
+        {
+          "name": "Innovation-grant eligibility",
+          "description": "Ask whether a small firm can apply to a federal digital-economy grant then open."
+        }
+      ],
+      "commonIssues": [
+        "Line blocked because the NIN name differs from the SIM registration",
+        "Report has no reference from the service",
+        "Application missing the tax number"
+      ],
+      "documentTips": [
+        "Bring the NIN slip and the SIM registration name.",
+        "Quote the error text and the service name."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Correct a SIM-to-NIN linkage",
+          "steps": [
+            {
+              "title": "Match the names",
+              "body": "A network shop cannot override a mismatched identity."
+            },
+            {
+              "title": "Quote the error",
+              "body": "A general complaint with no service name is closed."
+            },
+            {
+              "title": "Match CAC and tax",
+              "body": "A trading name is not the registered company."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
